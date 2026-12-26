@@ -1,0 +1,376 @@
+
+.about-section {
+  position: relative;
+  width: 100%;
+  min-height: 700px;
+  padding: 110px 8%;
+  background: #080812;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.about-container {
+  position: relative;
+  z-index: 2;
+  max-width: 1250px;
+  margin: auto;
+}
+
+/* Background Glow */
+
+.about-glow {
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.13;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.about-glow-one {
+  background: #9333ea;
+  top: 15%;
+  left: -150px;
+}
+
+.about-glow-two {
+  background: #3b82f6;
+  bottom: 5%;
+  right: -150px;
+}
+
+/* Main Content */
+
+.about-content {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+  gap: 85px;
+  margin-top: 70px;
+}
+
+/* Left Side */
+
+.about-left {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-image-card {
+  position: relative;
+  width: 100%;
+  max-width: 390px;
+  height: 440px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(168, 85, 247, 0.3);
+  border-radius: 30px;
+  background: linear-gradient(
+    145deg,
+    rgba(147, 51, 234, 0.15),
+    rgba(59, 130, 246, 0.08)
+  );
+  overflow: hidden;
+}
+
+.about-image-decoration {
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  border: 1px solid rgba(192, 132, 252, 0.4);
+  border-radius: 50%;
+  box-shadow:
+    0 0 40px rgba(147, 51, 234, 0.15),
+    inset 0 0 40px rgba(147, 51, 234, 0.1);
+  animation: aboutRotate 15s linear infinite;
+}
+
+@keyframes aboutRotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.about-avatar {
+  position: relative;
+  z-index: 2;
+  width: 210px;
+  height: 210px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px solid rgba(192, 132, 252, 0.5);
+  border-radius: 50%;
+  background: linear-gradient(145deg, #211438, #111827);
+  color: #c084fc;
+  box-shadow: 0 0 60px rgba(147, 51, 234, 0.25);
+}
+
+.about-avatar span {
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  color: white;
+}
+
+.about-image-caption {
+  position: absolute;
+  bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #d8b4fe;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Floating Card */
+
+.about-floating-card {
+  position: absolute;
+  right: -35px;
+  top: 65px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 20px;
+  border: 1px solid rgba(168, 85, 247, 0.35);
+  border-radius: 14px;
+  background: rgba(19, 15, 35, 0.95);
+  color: #e9d5ff;
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+  z-index: 3;
+}
+
+.about-floating-card svg {
+  color: #c084fc;
+}
+
+/* Right Side */
+
+.about-right {
+  width: 100%;
+}
+
+.about-small-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #c084fc;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.about-heading-line {
+  width: 35px;
+  height: 2px;
+  background: linear-gradient(90deg, #a855f7, #6366f1);
+}
+
+.about-main-title {
+  color: #ffffff;
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+.about-main-title span {
+  background: linear-gradient(90deg, #c084fc, #818cf8);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.about-paragraph {
+  color: #a1a1b5;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 15px;
+}
+
+/* Highlight Cards */
+
+.about-highlights {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.about-highlight-card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 17px 14px;
+  border: 1px solid rgba(168, 85, 247, 0.17);
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.025);
+  transition: all 0.3s ease;
+}
+
+.about-highlight-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(168, 85, 247, 0.6);
+  background: rgba(147, 51, 234, 0.08);
+}
+
+.highlight-icon {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  background: rgba(147, 51, 234, 0.15);
+  color: #c084fc;
+}
+
+.highlight-info h4 {
+  color: #ffffff;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.highlight-info p {
+  color: #9999ad;
+  font-size: 11px;
+}
+
+/* Technologies */
+
+.about-tech {
+  margin-top: 30px;
+}
+
+.about-tech h3 {
+  color: #ffffff;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.about-tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.about-tech-list span {
+  padding: 9px 14px;
+  border: 1px solid rgba(168, 85, 247, 0.25);
+  border-radius: 30px;
+  background: rgba(147, 51, 234, 0.07);
+  color: #d8b4fe;
+  font-size: 12px;
+  transition: all 0.3s ease;
+}
+
+.about-tech-list span:hover {
+  background: rgba(147, 51, 234, 0.2);
+  border-color: #a855f7;
+  transform: translateY(-3px);
+}
+
+/* Button */
+
+.about-button {
+  margin-top: 30px;
+}
+
+.about-project-button {
+  background: linear-gradient(135deg, #9333ea, #6366f1);
+}
+
+/* Responsive Design */
+
+@media (max-width: 1000px) {
+  .about-section {
+    padding: 90px 5%;
+  }
+
+  .about-content {
+    gap: 45px;
+  }
+
+  .about-floating-card {
+    right: -15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 55px;
+    margin-top: 45px;
+  }
+
+  .about-image-card {
+    max-width: 350px;
+    height: 380px;
+  }
+
+  .about-floating-card {
+    right: 0;
+    top: 35px;
+  }
+
+  .about-right {
+    max-width: 600px;
+    margin: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-section {
+    padding: 75px 5%;
+  }
+
+  .about-highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .about-image-card {
+    height: 330px;
+  }
+
+  .about-avatar {
+    width: 170px;
+    height: 170px;
+  }
+
+  .about-image-decoration {
+    width: 230px;
+    height: 230px;
+  }
+
+  .about-floating-card {
+    padding: 12px;
+    font-size: 10px;
+  }
+
+  .about-main-title {
+    font-size: 29px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-image-decoration {
+    animation: none;
+  }
+}

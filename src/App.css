@@ -1,0 +1,12 @@
+.portfolio-section {
+  position: relative;
+  padding: 100px 8%;
+  min-height: 350px;
+  background: #080812;
+}
+
+@media (max-width: 768px) {
+  .portfolio-section {
+    padding: 75px 5%;
+  }
+}

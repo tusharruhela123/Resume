@@ -1,0 +1,56 @@
+
+.magnetic-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 28px;
+  border: 1px solid rgba(168, 85, 247, 0.5);
+  border-radius: 50px;
+  background: linear-gradient(135deg, #9333ea, #6366f1);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  overflow: hidden;
+  transition:
+    box-shadow 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease;
+  box-shadow: 0 5px 25px rgba(147, 51, 234, 0.25);
+  will-change: transform;
+}
+
+.magnetic-button:hover {
+  border-color: #c084fc;
+  box-shadow: 0 8px 35px rgba(147, 51, 234, 0.5);
+}
+
+.magnetic-button-content {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.magnetic-button:focus-visible {
+  outline: 2px solid #c084fc;
+  outline-offset: 4px;
+}
+
+@media (max-width: 768px) {
+  .magnetic-button {
+    padding: 12px 23px;
+    font-size: 14px;
+  }
+}
+
+@media (hover: none), (pointer: coarse) {
+  .magnetic-button {
+    transform: none !important;
+  }
+}

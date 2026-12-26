@@ -1,0 +1,506 @@
+
+.hero-section {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: 130px 8% 100px;
+  background: #080812;
+  color: #ffffff;
+}
+
+/* Background Grid */
+.hero-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(139, 92, 246, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(139, 92, 246, 0.045) 1px, transparent 1px);
+  background-size: 55px 55px;
+  mask-image: linear-gradient(to bottom, black, transparent 90%);
+  pointer-events: none;
+}
+
+/* Background Glow */
+.hero-bg-glow {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.2;
+  pointer-events: none;
+}
+
+.hero-glow-one {
+  top: 5%;
+  left: -180px;
+  background: #7c3aed;
+}
+
+.hero-glow-two {
+  right: -150px;
+  bottom: 0;
+  background: #2563eb;
+}
+
+/* Main Container */
+.hero-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1250px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 60px;
+}
+
+/* Left Content */
+.hero-content {
+  width: 100%;
+}
+
+/* Available Badge */
+.hero-available {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 17px;
+  margin-bottom: 30px;
+  border: 1px solid rgba(34, 197, 94, 0.25);
+  border-radius: 50px;
+  background: rgba(34, 197, 94, 0.07);
+  color: #86efac;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.available-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 12px #22c55e;
+  animation: availablePulse 1.5s infinite;
+}
+
+@keyframes availablePulse {
+  50% {
+    opacity: 0.4;
+    transform: scale(0.7);
+  }
+}
+
+/* Greeting */
+.hero-greeting {
+  color: #a78bfa;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  margin-bottom: 12px;
+}
+
+/* Name */
+.hero-name {
+  font-size: clamp(48px, 6vw, 82px);
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -3px;
+  margin-bottom: 22px;
+}
+
+.hero-name span:first-child {
+  background: linear-gradient(90deg, #a78bfa, #60a5fa);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero-name-dot {
+  color: #a78bfa;
+}
+
+/* Animated Role */
+.hero-role {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 22px;
+  font-size: clamp(20px, 3vw, 27px);
+  font-weight: 600;
+}
+
+.role-prefix {
+  color: #d4d4e2;
+}
+
+.role-text {
+  color: #a78bfa;
+  display: inline-block;
+}
+
+/* Description */
+.hero-description {
+  max-width: 570px;
+  color: #a1a1b5;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 32px;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  align-items: center;
+}
+
+.hero-contact-button {
+  background: transparent;
+  border-color: rgba(167, 139, 250, 0.5);
+  box-shadow: none;
+}
+
+.hero-contact-button:hover {
+  background: rgba(124, 58, 237, 0.12);
+}
+
+/* Social Links */
+.hero-socials {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 23px;
+  margin-top: 42px;
+}
+
+.hero-socials > span {
+  color: #77778c;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hero-socials a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #b8b8c9;
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.hero-socials a:hover {
+  color: #a78bfa;
+}
+
+/* Right Profile Area */
+.hero-image-area {
+  position: relative;
+  width: 100%;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Profile Rings */
+.hero-image-ring {
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border: 1px solid rgba(167, 139, 250, 0.25);
+  border-radius: 50%;
+}
+
+.ring-one {
+  transform: rotate(35deg) scaleX(1.2);
+  animation: ringRotate 15s linear infinite;
+}
+
+.ring-two {
+  width: 400px;
+  height: 400px;
+  border-style: dashed;
+  border-color: rgba(96, 165, 250, 0.25);
+  animation: ringRotate 25s linear infinite reverse;
+}
+
+@keyframes ringRotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Profile Card */
+.hero-profile-card {
+  position: relative;
+  z-index: 2;
+  width: 290px;
+  height: 350px;
+  padding: 10px;
+  border: 1px solid rgba(167, 139, 250, 0.4);
+  border-radius: 35px;
+  background: linear-gradient(
+    145deg,
+    rgba(124, 58, 237, 0.2),
+    rgba(37, 99, 235, 0.08)
+  );
+  box-shadow:
+    0 0 60px rgba(124, 58, 237, 0.18),
+    inset 0 0 30px rgba(124, 58, 237, 0.08);
+}
+
+.profile-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  border-radius: 27px;
+  background: linear-gradient(145deg, #17132b, #101a35);
+  color: #a78bfa;
+}
+
+.profile-placeholder span {
+  font-size: 65px;
+  font-weight: 900;
+  letter-spacing: 5px;
+  background: linear-gradient(90deg, #a78bfa, #60a5fa);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* Floating Cards */
+.floating-card {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 17px;
+  border: 1px solid rgba(167, 139, 250, 0.25);
+  border-radius: 15px;
+  background: rgba(20, 20, 40, 0.9);
+  color: #d7d7e8;
+  font-size: 12px;
+  font-weight: 600;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+.floating-card svg {
+  color: #a78bfa;
+}
+
+.floating-card-top {
+  top: 55px;
+  right: -15px;
+}
+
+.floating-card-bottom {
+  bottom: 55px;
+  left: -25px;
+}
+
+.floating-status {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 10px #22c55e;
+}
+
+/* Scroll Indicator */
+.hero-scroll {
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: none;
+  background: transparent;
+  color: #85859a;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+.hero-scroll svg {
+  color: #a78bfa;
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+  .hero-section {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .hero-container {
+    gap: 25px;
+  }
+
+  .hero-image-area {
+    min-height: 400px;
+  }
+
+  .hero-image-ring {
+    width: 280px;
+    height: 280px;
+  }
+
+  .ring-two {
+    width: 330px;
+    height: 330px;
+  }
+
+  .hero-profile-card {
+    width: 240px;
+    height: 300px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: auto;
+    padding: 125px 6% 100px;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .hero-content {
+    text-align: center;
+  }
+
+  .hero-available {
+    margin-bottom: 25px;
+  }
+
+  .hero-name {
+    letter-spacing: -2px;
+  }
+
+  .hero-role {
+    justify-content: center;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-socials {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero-image-area {
+    min-height: 380px;
+  }
+
+  .hero-image-ring {
+    width: 270px;
+    height: 270px;
+  }
+
+  .ring-two {
+    width: 320px;
+    height: 320px;
+  }
+
+  .hero-profile-card {
+    width: 230px;
+    height: 280px;
+  }
+
+  .floating-card-top {
+    right: 0;
+  }
+
+  .floating-card-bottom {
+    left: 0;
+  }
+
+  .hero-scroll {
+    bottom: 20px;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 450px) {
+  .hero-name {
+    font-size: 45px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .hero-buttons .magnetic-button {
+    width: 100%;
+  }
+
+  .hero-image-area {
+    min-height: 330px;
+  }
+
+  .hero-profile-card {
+    width: 200px;
+    height: 250px;
+  }
+
+  .hero-image-ring {
+    width: 230px;
+    height: 230px;
+  }
+
+  .ring-two {
+    width: 270px;
+    height: 270px;
+  }
+
+  .floating-card {
+    padding: 10px 12px;
+    font-size: 10px;
+  }
+
+  .floating-card-top {
+    right: -5px;
+  }
+
+  .floating-card-bottom {
+    left: -5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-section *,
+  .hero-section *::before,
+  .hero-section *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
