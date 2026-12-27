@@ -23,9 +23,9 @@ const Footer = () => {
   ];
 
   const socialLinks = [
-    { icon: "GH", link: "https://github.com/", label: "GitHub" },
-    { icon: "in", link: "https://linkedin.com/", label: "LinkedIn" },
-    { icon: "IG", link: "https://instagram.com/", label: "Instagram" }
+    { icon: "GH", link: "https://github.com/tusharruhela123", label: "GitHub" },
+    { icon: "in", link: "https://www.linkedin.com/in/tushar-ruhela-686292395?", label: "LinkedIn" },
+    { icon: "IG", link: "https://instagram.com/anmolrajput2005/", label: "Instagram" }
   ];
 
   const scrollToSection = (id) => {
@@ -83,7 +83,7 @@ const Footer = () => {
               ))}
 
               <a
-                href="mailto:your-email@gmail.com"
+                href="mailto:ruhelatushar79@gmail.com"
                 className="social-icon"
                 aria-label="Email"
               >
@@ -114,11 +114,11 @@ const Footer = () => {
             </p>
 
             <a
-              href="mailto:your-email@gmail.com"
+              href="mailto:ruhelatushar79@gmail.com"
               className="footer-email"
             >
               <Mail size={17} />
-              your-email@gmail.com
+              ruhelatushar79@gmail.com
             </a>
 
             <button
