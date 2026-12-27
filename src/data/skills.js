@@ -1,4 +1,3 @@
-
 const skillCategories = [
   {
     title: "Frontend Development",
@@ -7,7 +6,8 @@ const skillCategories = [
       { name: "HTML5", level: 90 },
       { name: "CSS3", level: 85 },
       { name: "JavaScript", level: 75 },
-      { name: "React.js", level: 70 }
+      { name: "React.js", level: 70 },
+      { name: "Tailwind CSS", level: 75 }
     ]
   },
   {
@@ -28,7 +28,17 @@ const skillCategories = [
       { name: "GitHub", level: 65 },
       { name: "VS Code", level: 85 }
     ]
-  }
+  },
+  {
+  title: "Computer Fundamentals",
+  subtitle: "Essential computer knowledge, digital skills & everyday productivity tools.",
+  skills: [
+    { name: "Computer Basics", level: 85 },
+    { name: "MS Office", level: 80 },
+    { name: "MS Excel", level: 75 },
+    { name: "Internet & Email", level: 85 }
+  ]
+}
 ];
 
 export default skillCategories;

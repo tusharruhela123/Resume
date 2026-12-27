@@ -56,7 +56,28 @@ const projects = [
     githubLink: "https://github.com/tusharruhela123/Radha-Krishan-Gokul-mandir-kakore",
 
     className: "mandir-project"
-  }
+  },
+
+  {
+  number: "03",
+  category: "WEB DEVELOPMENT",
+  title: "Food Delivery Website",
+  description:
+    "A responsive food delivery web application built using React.js. Users can explore food items, add products to cart, remove items and calculate the total price dynamically.",
+  icon: ShoppingCart,
+  technologies: [
+    "React.js",
+    "JavaScript",
+    "HTML5",
+    "CSS3",
+    "Bootstrap"
+  ],
+  status: "Completed",
+  liveLink: "",
+  githubLink: "https://github.com/tusharruhela123/Food-delivery-website",
+  className: "food-project"
+},
+
 ];
 
 export default projects;

@@ -23,7 +23,8 @@ import "./SkillsSection.css";
 const categoryIcons = {
   "Frontend Development": Monitor,
   "Backend Development": Server,
-  "Programming & Tools": Cpu
+  "Programming & Tools": Cpu,
+  "Computer Fundamentals": Monitor
 };
 
 // Skill Icons
